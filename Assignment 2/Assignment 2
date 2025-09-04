@@ -1,0 +1,78 @@
+//Declare variables
+//Use let to change values
+let personName;
+let age;
+let student;
+
+//Assign values to stated variables
+personName="Burt Smith";
+age=52;
+student=true;
+
+//Log each variable value and its data type to the console
+console.log("Name:",personName, "Data Type:", typeof personName);
+console.log("Age:",age, "Data Type:", typeof age);
+console.log("Is Student:",student, "Data Type:", typeof student);
+
+//Declare variables
+let numOne;
+let numTwo;
+
+//Assign values
+numOne=10;
+numTwo=5;
+
+//Log arithimetic to console
+console.log("Addition",numOne+numTwo);
+console.log("Subtraction",numOne-numTwo);
+console.log("Multiplication",numOne*numTwo);
+console.log("Division",numOne/numTwo);
+
+//Declare variable
+const sentence = "Good Morning USA!";
+
+//Log length, first character and last to console
+console.log("String Length:", sentence.length);
+console.log("First Character:",sentence[0]);
+console.log("Last Character:",sentence[sentence.length-1]);
+
+//Declare variable
+let negNum=-9;
+
+//Log square, root and abs value to console
+console.log("Negative Number:",negNum);
+console.log("Square Root:",Math.pow(negNum));
+console.log("Squared:",Math.pow(negNum,2));
+console.log("Absolute Value:",Math.abs(negNum));
+
+//Declare variable
+let numA;
+let numB;
+
+//Assign values
+numA=10;
+numB=5;
+
+//Log whether numA is less than, equal to, or greater than numB
+console.log("Is Number1 > Number2?",numA>numB);
+console.log("Is Number1 < Number2?",numA<numB);
+console.log("Is Number1 = Number2?",numA===numB);
+
+//Assign values
+let raining=true;
+let sunny=false;
+
+//Log comparisions into console
+console.log("Is it raining and sunny?",raining && sunny);
+console.log("Is it raining or sunny?",raining||sunny);
+console.log("Is is not raining?",!raining);
+
+//Declare variables
+let firstName="Burt";
+let lastName="Smith";
+
+//Create template literal
+const greeting=`Hello, my name is ${firstName}${lastName}.`;
+
+//Log message into the console
+console.log(greeting);
